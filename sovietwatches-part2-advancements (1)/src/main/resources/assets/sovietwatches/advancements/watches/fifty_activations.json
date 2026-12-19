@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:emerald"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.fifty_activations.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.fifty_activations.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/ten_activations",
+  "criteria": {
+    "use_50": {
+      "trigger": "sovietwatches:watch_event",
+      "conditions": {
+        "event": "use_watch_50"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 120
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:enchanted_book"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.raketa_enchant_table.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.raketa_enchant_table.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/raketa_extreme_hills",
+  "criteria": {
+    "ench": {
+      "trigger": "minecraft:enchanted_item"
+    }
+  },
+  "rewards": {
+    "experience": 45
+  }
+}

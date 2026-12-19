@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:shulker_shell"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.orbit_shulker_shell.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.orbit_shulker_shell.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/orbit_enter_end",
+  "criteria": {
+    "lev": {
+      "trigger": "minecraft:levitation",
+      "conditions": {
+        "distance": {
+          "y": {
+            "min": 10
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 65
+  }
+}

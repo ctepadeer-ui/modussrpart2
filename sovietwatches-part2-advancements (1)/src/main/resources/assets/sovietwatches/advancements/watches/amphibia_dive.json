@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "sovietwatches:watch_vostok_amphibia"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.amphibia_dive.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.amphibia_dive.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/craft_amphibia",
+  "criteria": {
+    "evt": {
+      "trigger": "sovietwatches:watch_event",
+      "conditions": {
+        "event": "use_vostok_amphibia"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 40
+  }
+}

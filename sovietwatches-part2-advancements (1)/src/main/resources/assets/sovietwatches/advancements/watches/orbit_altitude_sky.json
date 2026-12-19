@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:feather"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.orbit_altitude_sky.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.orbit_altitude_sky.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/orbit_firework_boost",
+  "criteria": {
+    "alt": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "position": {
+          "y": {
+            "min": 220
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 60
+  }
+}

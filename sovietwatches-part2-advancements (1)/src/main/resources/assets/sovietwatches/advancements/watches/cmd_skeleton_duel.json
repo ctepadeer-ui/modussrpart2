@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:bow"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.cmd_skeleton_duel.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.cmd_skeleton_duel.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/cmd_zombie_patrol",
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:skeleton"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25
+  }
+}

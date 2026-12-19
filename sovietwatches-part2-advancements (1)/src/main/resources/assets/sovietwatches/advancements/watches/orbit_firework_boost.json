@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:fireworks"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.orbit_firework_boost.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.orbit_firework_boost.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/orbit_elytra_wings",
+  "criteria": {
+    "fw": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "minecraft:fireworks",
+            "count": {
+              "min": 16
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 35
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:sponge"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.amphibia_sponge.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.amphibia_sponge.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/amphibia_sea_lantern",
+  "criteria": {
+    "sp": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "minecraft:sponge"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 60
+  }
+}

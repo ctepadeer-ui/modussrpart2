@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:ender_eye"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.orbit_ender_eye.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.orbit_ender_eye.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/orbit_chronograph",
+  "criteria": {
+    "eye": {
+      "trigger": "minecraft:used_ender_eye"
+    }
+  },
+  "rewards": {
+    "experience": 40
+  }
+}

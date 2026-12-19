@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:lapis_block"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.amphibia_lapis_dial.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.amphibia_lapis_dial.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/amphibia_diamond_core",
+  "criteria": {
+    "lap": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "minecraft:lapis_block"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 35
+  }
+}

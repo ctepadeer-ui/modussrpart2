@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:glowstone_dust"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.ten_activations.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.ten_activations.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/first_activation",
+  "criteria": {
+    "use_10": {
+      "trigger": "sovietwatches:watch_event",
+      "conditions": {
+        "event": "use_watch_10"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 50
+  }
+}

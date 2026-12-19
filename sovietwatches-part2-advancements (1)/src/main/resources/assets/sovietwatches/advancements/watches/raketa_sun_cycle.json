@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "sovietwatches:watch_raketa_copernicus"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.raketa_sun_cycle.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.raketa_sun_cycle.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/craft_raketa",
+  "criteria": {
+    "evt": {
+      "trigger": "sovietwatches:watch_event",
+      "conditions": {
+        "event": "use_raketa_copernicus"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 35
+  }
+}

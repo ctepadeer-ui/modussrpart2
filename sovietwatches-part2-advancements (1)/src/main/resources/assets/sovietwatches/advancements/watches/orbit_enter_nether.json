@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:netherrack"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.orbit_enter_nether.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.orbit_enter_nether.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/orbit_chronograph",
+  "criteria": {
+    "dim": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "the_nether"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 40
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:bone"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.cmd_wolf_pack.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.cmd_wolf_pack.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/cmd_order",
+  "criteria": {
+    "tame": {
+      "trigger": "minecraft:tame_animal"
+    }
+  },
+  "rewards": {
+    "experience": 35
+  }
+}

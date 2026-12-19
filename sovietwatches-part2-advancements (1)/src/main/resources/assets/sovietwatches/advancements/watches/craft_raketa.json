@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "sovietwatches:watch_raketa_copernicus"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.craft_raketa.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.craft_raketa.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/craft_komandirskie",
+  "criteria": {
+    "got_watch": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "sovietwatches:watch_raketa_copernicus"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 40
+  }
+}

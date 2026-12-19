@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:sand"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.raketa_desert_sundial.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.raketa_desert_sundial.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/raketa_golden_carrot",
+  "criteria": {
+    "loc": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "biome": "minecraft:desert"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 30
+  }
+}

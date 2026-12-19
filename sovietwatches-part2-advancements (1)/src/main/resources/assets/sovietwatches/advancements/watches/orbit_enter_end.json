@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:end_stone"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.orbit_enter_end.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.orbit_enter_end.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/orbit_ender_eye",
+  "criteria": {
+    "dim": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "the_end"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 75
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:melon"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.raketa_jungle_expedition.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.raketa_jungle_expedition.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/raketa_desert_sundial",
+  "criteria": {
+    "loc": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "biome": "minecraft:jungle"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 35
+  }
+}

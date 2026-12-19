@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:emerald"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.cmd_trade_emerald.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.cmd_trade_emerald.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/cmd_golden_apple",
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade"
+    }
+  },
+  "rewards": {
+    "experience": 30
+  }
+}

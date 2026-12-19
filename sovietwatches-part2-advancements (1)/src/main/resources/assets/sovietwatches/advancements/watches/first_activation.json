@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:blaze_powder"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.first_activation.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.first_activation.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/craft_komandirskie",
+  "criteria": {
+    "use_any": {
+      "trigger": "sovietwatches:watch_event",
+      "conditions": {
+        "event": "use_any_watch"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 30
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "sovietwatches:watch_poljot_sturmanskie"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.orbit_gagarin_legend.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.orbit_gagarin_legend.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/orbit_altitude_sky",
+  "criteria": {
+    "evt": {
+      "trigger": "sovietwatches:watch_event",
+      "conditions": {
+        "event": "use_sturmanskie_high_altitude"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 300
+  }
+}

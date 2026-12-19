@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:red_mushroom"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.raketa_mushroom_island.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.raketa_mushroom_island.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/raketa_jungle_expedition",
+  "criteria": {
+    "loc": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "biome": "minecraft:mushroom_island"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 120
+  }
+}

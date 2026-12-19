@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:packed_ice"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.raketa_ice_plains.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.raketa_ice_plains.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/raketa_taiga_trek",
+  "criteria": {
+    "loc": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "biome": "minecraft:ice_flats"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 50
+  }
+}

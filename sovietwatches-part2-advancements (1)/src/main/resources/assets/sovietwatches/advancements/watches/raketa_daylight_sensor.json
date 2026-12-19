@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:daylight_detector"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.raketa_daylight_sensor.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.raketa_daylight_sensor.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/raketa_cake_feast",
+  "criteria": {
+    "ds": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "minecraft:daylight_detector"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25
+  }
+}

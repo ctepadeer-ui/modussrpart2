@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "sovietwatches:watch_poljot_sturmanskie"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.craft_sturmanskie.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.craft_sturmanskie.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/craft_amphibia",
+  "criteria": {
+    "got_watch": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "sovietwatches:watch_poljot_sturmanskie"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 75
+  }
+}

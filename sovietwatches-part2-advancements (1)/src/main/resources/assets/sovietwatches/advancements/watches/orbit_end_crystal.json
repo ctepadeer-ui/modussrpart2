@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:end_crystal"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.orbit_end_crystal.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.orbit_end_crystal.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/orbit_chorus_ration",
+  "criteria": {
+    "ec": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "minecraft:end_crystal"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 70
+  }
+}

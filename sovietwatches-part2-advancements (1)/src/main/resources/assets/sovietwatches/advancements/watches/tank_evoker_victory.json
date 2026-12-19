@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:totem_of_undying"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.tank_evoker_victory.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.tank_evoker_victory.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/tank_diamond_bulwark",
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:evocation_illager"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 150
+  }
+}

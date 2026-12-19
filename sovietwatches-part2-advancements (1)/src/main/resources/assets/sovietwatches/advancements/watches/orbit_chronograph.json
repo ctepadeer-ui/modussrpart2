@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "sovietwatches:watch_poljot_sturmanskie"
+    },
+    "title": {
+      "translate": "advancement.sovietwatches.orbit_chronograph.title"
+    },
+    "description": {
+      "translate": "advancement.sovietwatches.orbit_chronograph.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "sovietwatches:watches/craft_sturmanskie",
+  "criteria": {
+    "evt": {
+      "trigger": "sovietwatches:watch_event",
+      "conditions": {
+        "event": "use_poljot_sturmanskie"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 45
+  }
+}
